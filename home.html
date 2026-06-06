@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanNest — Craft Comfort. Live Beautifully.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-couch"></i></span>
+        <span class="logo-text">Urban<span class="logo-accent">Nest</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#categories" class="nav-link">Categories</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="searchToggle" title="Search">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="nav-icon-btn" title="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="badge">3</span>
+        </button>
+        <button class="nav-icon-btn cart-btn" id="cartBtn" title="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+        <button class="nav-icon-btn" title="Account">
+          <i class="fas fa-user"></i>
+        </button>
+        <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="search-inner">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search for furniture, decor, lighting…" id="searchInput" />
+        <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <div class="announcement-bar">
+    <span>🚚 Free Shipping on Orders Over $500</span>
+    <span class="sep">|</span>
+    <span>❄️ Winter Sale — Up to 40% Off</span>
+    <span class="sep">|</span>
+    <span>🎁 Gift Cards Available</span>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-blob blob-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content reveal">
+      <span class="hero-badge">New Collection 2026</span>
+      <h1 class="hero-title">Craft Comfort.<br /><em>Live Beautifully.</em></h1>
+      <p class="hero-sub">Transform your home with premium furniture and decor collections curated for the modern lifestyle.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="#categories" class="btn btn-outline">Explore Collection</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>12K+</strong><span>Products</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><strong>98%</strong><span>Satisfied</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><strong>50+</strong><span>Brands</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right">
+      <div class="hero-card-float card-f1">
+        <i class="fas fa-star"></i> 4.9 Rating
+      </div>
+      <div class="hero-card-float card-f2">
+        <i class="fas fa-truck"></i> Free Delivery
+      </div>
+      <div class="hero-img-wrapper">
+        <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\index-1.jpg" width="700px">
+        <!-- <> -->
+      
+        <!-- <div class="hero-img-bg"></div>
+        <div class="hero-room-mock">
+          <div class="room-sofa"></div>
+          <div class="room-table"></div>
+          <div class="room-lamp"></div>
+          <div class="room-plant"></div>
+          <div class="room-rug"></div>
+          <div class="room-wall-art"></div> -->
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORIES SECTION ========== -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Browse By</span>
+        <h2 class="section-title">Shop Categories</h2>
+        <p class="section-sub">Discover our handpicked collections across every room in your home.</p>
+      </div>
+      <div class="categories-grid reveal-up">
+        <div class="cat-card" data-category="Furniture">
+          <div class="cat-img cat-furniture">
+            <!-- <div class="cat-icon-wrap"> -->
+              <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\furniture-0.png">
+            <!-- </div> -->
+          </div>
+          <div class="cat-info">
+            <h3>Furniture</h3>
+            <span>240+ Items</span>
+          </div>
+        </div>
+        <div class="cat-card" data-category="Kitchen">
+          <div class="cat-img cat-kitchen">
+            <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\kitchen.jpg">
+            <!-- <div class="cat-icon-wrap"><i class="fas fa-utensils"></i></div> -->
+          </div>
+          <div class="cat-info">
+            <h3>Kitchen &amp; Dining</h3>
+            <span>180+ Items</span>
+          </div>
+        </div>
+        <div class="cat-card" data-category="Lighting">
+          <div class="cat-img cat-lighting">
+            <!-- <div class="cat-icon-wrap"><i class="fas fa-lightbulb"></i></div> -->
+              <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\lamp.jpg">
+          </div>
+          <div class="cat-info">
+            <h3>Lamps &amp; Lighting</h3>
+            <span>95+ Items</span>
+          </div>
+        </div>
+        <div class="cat-card" data-category="Bedroom">
+          <div class="cat-img cat-bedroom">
+            <!-- <div class="cat-icon-wrap"><i class="fas fa-bed"></i></div> -->
+              <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\bedroom.jpg">
+          </div>
+          <div class="cat-info">
+            <h3>Bedroom</h3>
+            <span>160+ Items</span>
+          </div>
+        </div>
+        <div class="cat-card" data-category="Living Room">
+          <div class="cat-img cat-living">
+            <!-- <div class="cat-icon-wrap"><i class="fas fa-tv"></i></div> -->
+              <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\living-room.jpg">
+          </div>
+          <div class="cat-info">
+            <h3>Living Room</h3>
+            <span>210+ Items</span>
+          </div>
+        </div>
+        <div class="cat-card" data-category="Decor">
+          <div class="cat-img cat-decor">
+            <!-- <div class="cat-icon-wrap"><i class="fas fa-leaf"></i></div> -->
+              <img src="C:\Users\rrpci\Desktop\UrbanNest\assets\images\home-decor.jpg">
+          </div>
+          <div class="cat-info">
+            <h3>Home Decor</h3>
+            <span>320+ Items</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PRODUCTS SECTION ========== -->
+  <section class="section products-section" id="products">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Handpicked For You</span>
+        <h2 class="section-title">Featured Products</h2>
+        <p class="section-sub">Premium furniture and decor selected by our design experts.</p>
+      </div>
+      <div class="products-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="furniture">Furniture</button>
+        <button class="filter-btn" data-filter="lighting">Lighting</button>
+        <button class="filter-btn" data-filter="decor">Decor</button>
+        <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="section why-section" id="about">
+    <div class="why-bg-shape"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Our Promise</span>
+        <h2 class="section-title">Why Choose UrbanNest?</h2>
+        <p class="section-sub">We go beyond furniture — we craft experiences that turn a house into a home.</p>
+      </div>
+      <div class="why-grid reveal-up">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Orders dispatched within 24 hours. Premium white-glove delivery available nationwide.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-award"></i></div>
+          <h3>Premium Quality</h3>
+          <p>Every piece is crafted from sustainably sourced materials, built to last a lifetime.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-undo-alt"></i></div>
+          <h3>Easy Returns</h3>
+          <p>Not satisfied? Return within 30 days — no questions asked, hassle-free process.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Secure Payments</h3>
+          <p>Bank-grade SSL encryption. Pay with card, UPI, or EMI — always safe and secure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEST SELLERS ========== -->
+  <section class="section bestsellers-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Top Picks</span>
+        <h2 class="section-title">Best Sellers</h2>
+        <p class="section-sub">Our most-loved pieces — consistently top-rated by thousands of happy homes.</p>
+      </div>
+      <div class="bestsellers-grid" id="bestsellersGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">What Customers Say</span>
+        <h2 class="section-title">Loved by Thousands</h2>
+      </div>
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"Absolutely blown away by the quality. The sofa set transformed my entire living room. It's everything I dreamed of — sturdy, elegant, and so comfortable."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar av1"></div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"The delivery was incredibly fast and the packaging was immaculate. My new dining set arrived without a single scratch. UrbanNest truly cares about the customer experience."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar av2"></div>
+              <div>
+                <strong>Arjun Mehta</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"I've ordered from many furniture stores and nothing compares to UrbanNest. The craftsmanship is exceptional and the design team's recommendations were spot on."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar av3"></div>
+              <div>
+                <strong>Sneha Iyer</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"The bedside lamp I ordered is a piece of art. It completely elevates the bedroom mood. I've already recommended UrbanNest to all my friends and family."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar av4"></div>
+              <div>
+                <strong>Ravi Krishnan</strong>
+                <div class="stars">★★★★☆</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+            <p>"Fantastic return policy and even better products. I returned one item without any friction and the refund was processed in 2 days. This is how e-commerce should work."</p>
+            <div class="testi-footer">
+              <div class="testi-avatar av5"></div>
+              <div>
+                <strong>Meera Nair</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ SECTION ========== -->
+  <section class="section faq-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked</h2>
+      </div>
+      <div class="faq-list reveal-up" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>What is your delivery timeframe?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>Most orders are dispatched within 24 hours and delivered within 3–7 business days. White-glove premium delivery is available for large furniture items, typically scheduled within 5–10 business days.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Do you offer assembly services?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>Yes! Our professional assembly service is available for all furniture items. You can add it during checkout for a nominal fee. Our trained technicians will assemble and place your furniture exactly where you want it.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>What is your return policy?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>We offer a 30-day hassle-free return policy. If you're not completely satisfied, simply contact our support team and we'll arrange a pickup and full refund. Items must be in their original condition.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Are your materials sustainably sourced?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>Absolutely. We are deeply committed to sustainability. All our wood is FSC-certified, fabrics are OEKO-TEX® certified, and we partner exclusively with manufacturers who follow eco-responsible practices.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Can I track my order in real-time?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>Yes! Once your order ships, you'll receive an email and SMS with a live tracking link. You can also log in to your UrbanNest account anytime to check the status of all your orders.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Do you offer bulk or business orders?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>Yes, we have a dedicated B2B team for bulk orders, hotels, offices, and interior designers. Contact us at business@urbannest.com for custom pricing, catalogues, and account management.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="section newsletter-section">
+    <div class="newsletter-inner reveal">
+      <div class="newsletter-deco n1"></div>
+      <div class="newsletter-deco n2"></div>
+      <span class="section-tag">Stay In The Loop</span>
+      <h2>Get Exclusive Deals &amp; Design Tips</h2>
+      <p>Join 50,000+ homeowners who receive curated offers, style guides, and new arrivals first.</p>
+      <form class="newsletter-form" id="newsletterForm" novalidate>
+        <div class="newsletter-input-wrap">
+          <i class="fas fa-envelope"></i>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address…" required />
+          <button type="submit" class="btn btn-primary">Subscribe <i class="fas fa-paper-plane"></i></button>
+        </div>
+        <span class="newsletter-msg" id="newsletterMsg"></span>
+      </form>
+      <p class="newsletter-note"><i class="fas fa-lock"></i> No spam, ever. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">We'd Love to Hear from You</h2>
+      </div>
+      <div class="contact-grid reveal-up">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Our Showroom</strong>
+              <p>42 Design Avenue, HSR Layout, Bengaluru, Karnataka 560102</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Call Us</strong>
+              <p>+91 98765 43210 (Mon–Sat, 9am–7pm)</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@urbannest.in</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" id="cName" placeholder="John Doe" required />
+              <span class="form-err" id="cNameErr"></span>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="cEmail" placeholder="john@email.com" required />
+              <span class="form-err" id="cEmailErr"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" id="cSubject" placeholder="How can we help?" required />
+            <span class="form-err" id="cSubjectErr"></span>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="cMsg" rows="5" placeholder="Tell us more…" required></textarea>
+            <span class="form-err" id="cMsgErr"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Send Message <i class="fas fa-arrow-right"></i></button>
+          <p class="form-success" id="contactSuccess"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="nav-logo">
+              <span class="logo-icon"><i class="fas fa-couch"></i></span>
+              <span class="logo-text">Urban<span class="logo-accent">Nest</span></span>
+            </a>
+            <p>Transforming houses into homes with thoughtfully designed furniture and decor for modern living.</p>
+            <div class="footer-socials">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-pinterest-p"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#">Furniture</a></li>
+              <li><a href="#">Kitchen &amp; Dining</a></li>
+              <li><a href="#">Lamps &amp; Lighting</a></li>
+              <li><a href="#">Bedroom</a></li>
+              <li><a href="#">Living Room</a></li>
+              <li><a href="#">Home Decor</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">Track Your Order</a></li>
+              <li><a href="#">Returns &amp; Exchanges</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 UrbanNest. All rights reserved. Crafted with <i class="fas fa-heart" style="color:#E63946"></i> for beautiful homes.</p>
+        <div class="footer-payments">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-amex"></i>
+          <i class="fab fa-cc-paypal"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CART SIDEBAR ========== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart <span id="cartItemCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty">
+        <i class="fas fa-shopping-bag"></i>
+        <p>Your cart is empty</p>
+        <a href="#products" class="btn btn-primary" id="startShoppingBtn">Start Shopping</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn btn-primary" style="width:100%;margin-top:12px">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- ========== TOAST NOTIFICATION ========== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Added to cart!</span>
+  </div>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-to-top" id="backToTop" title="Back to Top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
